@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="logo">Chez Marcel</div>
+        <nav>
+            <a href="#">Accueil</a>
+            <a href="#menu">Notre carte</a>
+            <a href="#reservation">Contact</a>
+        </nav>
+        <a href="#reservation" class="btn-cta">Réserver une table</a>
+    </header>
+    <section class="hero">
+        <h1><span>Chez Marcel</span></h1>
+        <p>L'excellence du terroir lyonnais, de la Saône à votre assiette.</p>
+    </section>
+    
+    <section class="menu-section" id="menu">
+        <h2>Nos plats signatures</h2>
+        <div class="grid-plats">
+            <div class="plat-card">
+                <img src="c:\Users\PNM\Pictures\IMAGE\Quenelles de brochet.jpg.webp" alt="quenelles de brochet">
+                <h3>Quenelles de Brochet</h3>
+                <p class="price">28 £</p>
+            </div>
+            <div class="plat-card">
+                <img src="c:\Users\PNM\Pictures\IMAGE\Pâté en Croûte.jpg" alt="pâté en croûte">
+                <h3>Pâté en Croûte</h3>
+                <p class="price">22 £</p>
+            </div>
+            <div class="plat-card">
+                <img src="c:\Users\PNM\Downloads\Boeuf charolais.jpg" alt="Boeuf charolais">
+                <h3>Boeuf charolais</h3>
+                <p class="price">32 £</p>
+            </div>
+        </div>
+    </section>
+    <section class="booking-section" id="reservation">
+        <h2 style="text-align: center;">Réserver une table</h2>
+        <form>
+            <input type="text" placeholder="Votre nom" required>
+            <input type="date" placeholder="date" required>
+            <input type="time" min="12:00" max="22:30" required>
+            <input type="text" placeholder="Nombre de personnes">
+            <button type="submit">Confirmer la résérvation</button>
+        </form>
+    </section>
+
+    <section class="avis">
+        <h2>Avis de nos clients</h2>
+        <div class="avis-container">
+            <div class="avis-card">
+                <img src="c:\Users\PNM\Downloads\Sarah.jpg" alt="Emma">
+                 <p class="message">“Une soirée parfait.<br> Cuisine raffiné.”</p>
+                 <p class="auteur">Sarah 05/03/2026.</p>
+            </div>
+            <div class="avis-card">
+                <img src="c:\Users\PNM\Downloads\Jack.jpg" alt="jack">
+                 <p class="message">“Cadre magnifique.<br> Produits frais.”</p>
+                 <p class="auteur">Jack 03/02/2026.</p>
+            </div>
+            <div class="avis-card">
+                <img src="c:\Users\PNM\Downloads\Emma.jpg" alt="Emma">
+                  <p class="message">“Très bon repas,<br> dans l’ensemble.”</p>
+                  <p class="auteur">Emma 27/02/2026.</p>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="footer-info">
+            <h3>NOS HORAIRES</h3>
+            <p>Mar-Sam:12h-14h<br>19h-22h30</p>
+            <p>Dim:12h-15h</p>
+            <p>Lun:femré</p>
+        </div>
+        <div class="footer-info">
+            <h3>NOTRE ADRESS</h3>
+            <P>Lyon 2ème-14 <br>14 rue des Marroniers</P>
+        </div>
+        <div class="footer-info">
+            <h3>CONTACT</h3>
+            <P>04 78 XX XX XX </P>
+        </div>
+        <div class="footer-info">
+            <h3>EMAIL</h3>
+            <P>contact@chez <br>marcel.fr</P>
+        </div>
+    </footer>
+
+    
+</body>
+</html>
